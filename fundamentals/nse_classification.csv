@@ -23,7 +23,6 @@ BETA,Beta Drugs Limited,INE351Y01019,EQ,Healthcare,Healthcare,Pharmaceuticals & 
 BOHRAIND,Bohra Industries Limited,INE802W01023,EQ,Commodities,Chemicals,Fertilizers & Agrochemicals,Fertilizers,override
 BSE,BSE Limited,INE118H01025,EQ,Financial Services,Financial Services,Capital Markets,Exchange and Data Platform,override
 CDSL,Central Depository Services (India) Limited,INE736A01011,EQ,Financial Services,Financial Services,Capital Markets,Depositories Clearing Houses and Other Intermediaries,override
-CLCIND,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 CONSOFINVT,Consolidated Finvest & Holdings Limited,INE025A01027,BE,Financial Services,Financial Services,Finance,Investment Company,override
 CRESTO,CRESTO TECHNO LIMITED,INE203Y01012,BE,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Media & Entertainment,override
 CROWN,Crown Lifters Limited,INE491V01019,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,override
@@ -59,7 +58,6 @@ KRISHNADEF,Krishna Defence And Allied Industries Limited,INE0J5601015,EQ,Industr
 KRITIKA,Kritika Wires Limited,INE00Z501029,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 KSHITIJPOL,Kshitij Polyline Limited,INE013801027,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Household Products,Stationary,override
 LAGNAM,Lagnam Spintex Limited,INE548Z01017,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
-LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
 LATTEYS,Latteys Industries Limited,INE262Z01023,EQ,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines,override
 LAXMICOT,Laxmi Cotspin Limited,INE801V01019,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 LEMERITE,Le Merite Exports Limited,INE0G1L01025,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
@@ -97,7 +95,6 @@ RKEC,RKEC Projects Limited,INE786W01010,BE,Industrials,Construction,Construction
 RPPL,Rajshree Polypack Limited,INE760W01023,BE,Industrials,Capital Goods,Industrial Products,Packaging,override
 SAGARDEEP,Sagardeep Alloys Limited,INE976T01013,EQ,Commodities,Metals & Mining,Non - Ferrous Metals,Copper,override
 SAKAR,Sakar Healthcare Limited,INE732S01012,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
-SELMC,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 SERVOTECH,Servotech Renewable Power System Limited,INE782X01033,EQ,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment,override
 SHANTI,Shanti Overseas (India) Limited,INE933X01016,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products,override
 SHRADHA,Shradha Realty Limited,INE715Y01031,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,override
@@ -116,7 +113,6 @@ TOUCHWOOD,Touchwood Entertainment Limited,INE486Y01013,EQ,Consumer Discretionary
 TSFINV,TSF INVESTMENTS LIMITED,INE202Z01029,EQ,Financial Services,Financial Services,Finance,Holding Company,override
 UNIINFO,Uniinfo Telecom Services Limited,INE481Z01011,EQ,Telecommunication,Telecommunication,Telecom - Services,Telecom - Infrastructure,override
 UNITEDTEA,The United Nilgiri Tea Estates Company Limited,INE458F01011,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Tea & Coffee,override
-UNIVAFOODS,,,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
 UNIVASTU,Univastu India Limited,INE562X01013,BE,Industrials,Construction,Construction,Civil Construction,override
 VAISHALI,Vaishali Pharma Limited,INE972X01022,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
 VARDHACRLC,Vardhman Acrylics Limited,INE116G01013,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
@@ -2601,6 +2597,10 @@ ASIANTNE,Asian Tea & Exports Limited,INE822B01017,EQ,Services,Services,Commercia
 AVANTEL,Avantel Limited,INE005B01027,EQ,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense,override
 BRIGHTOUTD,Bright Outdoor Media Limited,INE0OMI01019,EQ,Consumer Discretionary,Media Entertainment & Publication,Media,Advertising & Media Agencies,override
 BRNL,Bharat Road Network Limited,INE727S01012,EQ,Industrials,Construction,Construction,Civil Construction,override
+CLCIND,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 DJML,DJ Mediaprint & Logistics Limited,INE0B1K01014,EQ,Services,Services,Transport Services,Logistics Solution Provider,override
 KRITI,Kriti Industries (India) Limited,INE479D01038,EQ,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial,override
+LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
+SELMC,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 SIS,SIS LIMITED,INE285J01028,EQ,Consumer Discretionary,Consumer Services,Other Consumer Services,Other Consumer Services,override
+UNIVAFOODS,,,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
