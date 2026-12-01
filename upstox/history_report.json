@@ -1,13 +1,15 @@
 {
- "when": "2026-11-27T19:32:09.375091Z",
+ "when": "2026-12-01T04:22:46.716707Z",
  "range": [
-  "2026-09-01",
-  "2026-11-27"
+  "2026-11-24",
+  "2026-12-01"
  ],
- "stocks_requested": 2613,
- "fetched": 2602,
+ "stocks_requested": 2614,
+ "fetched": 2601,
  "empty": [
-  "KALYANI"
+  "ELCIDIN",
+  "KALYANI",
+  "WILLAMAGOR"
  ],
  "no_upstox_key": [
   "DRAGARWQ",
@@ -22,38 +24,12 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 153382,
+ "bars": 10384,
  "complete": true,
  "stopped_early": false,
  "years_written": [
   "2026"
  ],
- "big_jumps_over_35pct": [
-  {
-   "symbol": "BHAGYANGR",
-   "date": "2026-10-08",
-   "move_pct": -90.9
-  },
-  {
-   "symbol": "VERANDA",
-   "date": "2026-10-06",
-   "move_pct": -86.0
-  },
-  {
-   "symbol": "INDIAGLYCO",
-   "date": "2026-09-02",
-   "move_pct": -78.8
-  },
-  {
-   "symbol": "HEGAM",
-   "date": "2026-09-07",
-   "move_pct": -62.6
-  },
-  {
-   "symbol": "POLICYBZR",
-   "date": "2026-09-24",
-   "move_pct": -36.0
-  }
- ],
+ "big_jumps_over_35pct": [],
  "note": "Upstox prices are not adjusted for splits/bonus: a big one-day jump that is really a split is listed in big_jumps."
 }
