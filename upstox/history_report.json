@@ -1,11 +1,11 @@
 {
- "when": "2026-12-03T16:18:26.715798Z",
+ "when": "2026-12-04T21:57:38.344460Z",
  "range": [
-  "2026-11-26",
-  "2026-12-03"
+  "2026-11-27",
+  "2026-12-04"
  ],
- "stocks_requested": 2615,
- "fetched": 2602,
+ "stocks_requested": 2616,
+ "fetched": 2603,
  "empty": [
   "ELCIDIN",
   "KALYANI",
@@ -24,7 +24,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 12987,
+ "bars": 15088,
  "complete": true,
  "stopped_early": false,
  "years_written": [
