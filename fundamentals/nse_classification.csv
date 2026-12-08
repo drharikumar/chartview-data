@@ -23,6 +23,7 @@ BETA,Beta Drugs Limited,INE351Y01019,EQ,Healthcare,Healthcare,Pharmaceuticals & 
 BOHRAIND,Bohra Industries Limited,INE802W01023,EQ,Commodities,Chemicals,Fertilizers & Agrochemicals,Fertilizers,override
 BSE,BSE Limited,INE118H01025,EQ,Financial Services,Financial Services,Capital Markets,Exchange and Data Platform,override
 CDSL,Central Depository Services (India) Limited,INE736A01011,EQ,Financial Services,Financial Services,Capital Markets,Depositories Clearing Houses and Other Intermediaries,override
+CLCIND,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 CONSOFINVT,Consolidated Finvest & Holdings Limited,INE025A01027,BE,Financial Services,Financial Services,Finance,Investment Company,override
 CRESTO,CRESTO TECHNO LIMITED,INE203Y01012,BE,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Media & Entertainment,override
 CROWN,Crown Lifters Limited,INE491V01019,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,override
@@ -366,6 +367,7 @@ BAJAJHFL,Bajaj Housing Finance Limited,INE377Y01014,EQ,Financial Services,Financ
 BAJAJHIND,Bajaj Hindusthan Sugar Limited,INE306A01021,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,override
 BAJAJHLDNG,Bajaj Holdings & Investment Limited,INE118A01012,EQ,Financial Services,Financial Services,Finance,Holding Company,override
 BAJAJINDEF,Indef Manufacturing Limited,INE0O9T01021,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
+BAJAJNIV,Bajaj Nivesh Limited,INE288A01013,EQ,Financial Services,Financial Services,Finance,Investment Company,bse:ComHeader
 BAJAJST,Bajaj Steel Industries Limited,INE704G01024,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
 BAJEL,Bajel Projects Limited,INE0KQN01018,EQ,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment,override
 BAJFINANCE,Bajaj Finance Limited,INE296A01032,EQ,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC),override
@@ -1359,7 +1361,6 @@ MAHASTEEL,Mahamaya Steel Industries Limited,INE451L01014,BE,Industrials,Capital 
 MAHEPC,Mahindra EPC Irrigation Limited,INE215D01010,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
 MAHLIFE,Mahindra Lifespace Developers Limited,INE813A01018,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,override
 MAHLOG,Mahindra Logistics Limited,INE766P01016,EQ,Services,Services,Transport Services,Logistics Solution Provider,override
-MAHSCOOTER,Maharashtra Scooters Limited,INE288A01013,BE,Financial Services,Financial Services,Finance,Investment Company,override
 MAHSEAMLES,Maharashtra Seamless Limited,INE271B01025,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 MAITHANALL,Maithan Alloys Limited,INE683C01011,EQ,Commodities,Metals & Mining,Ferrous Metals,Ferro & Silica Manganese,override
 MAJESAUT,Majestic Auto Limited,INE201B01022,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,override
@@ -1785,6 +1786,7 @@ RADIOCITY,Music Broadcast Limited,INE919I01024,EQ,Consumer Discretionary,Media E
 RAILTEL,Railtel Corporation Of India Limited,INE0DD101019,EQ,Telecommunication,Telecommunication,Telecom - Services,Other Telecom Services,override
 RAIN,Rain Industries Limited,INE855B01025,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals,override
 RAINBOW,Rainbow Childrens Medicare Limited,INE961O01016,EQ,Healthcare,Healthcare,Healthcare Services,Hospital,override
+RAJCC,Raj Consumer Care Limited,INE294G01026,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Edible Oil,bse:ComHeader
 RAJOOENG,Rajoo Engineers Limited,INE535F01024,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
 RAJRATAN,Rajratan Global Wire Limited,INE451D01029,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 RAJRILTD,Raj Rayon Industries Limited,INE533D01032,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
@@ -1853,7 +1855,6 @@ RNBDENIMS,R&B Denims Limited,INE012Q01039,BE,Consumer Discretionary,Textiles,Tex
 ROHLTD,Royal Orchid Hotels Limited,INE283H01019,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts,override
 ROLEXRINGS,Rolex Rings Limited,INE645S01024,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 ROLLT,Rollatainers Limited,INE927A01040,BE,Industrials,Capital Goods,Industrial Products,Packaging,override
-ROML,Raj Oil Mills Limited,INE294G01026,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Edible Oil,override
 ROSSARI,Rossari Biotech Limited,INE02A801020,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals,override
 ROSSELLIND,Rossell India Limited,INE847C01020,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Tea & Coffee,override
 ROSSTECH,Rossell Techsys Limited,INE0OJW01016,EQ,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense,override
@@ -2597,10 +2598,11 @@ ASIANTNE,Asian Tea & Exports Limited,INE822B01017,EQ,Services,Services,Commercia
 AVANTEL,Avantel Limited,INE005B01027,EQ,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense,override
 BRIGHTOUTD,Bright Outdoor Media Limited,INE0OMI01019,EQ,Consumer Discretionary,Media Entertainment & Publication,Media,Advertising & Media Agencies,override
 BRNL,Bharat Road Network Limited,INE727S01012,EQ,Industrials,Construction,Construction,Civil Construction,override
-CLCIND,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 DJML,DJ Mediaprint & Logistics Limited,INE0B1K01014,EQ,Services,Services,Transport Services,Logistics Solution Provider,override
 KRITI,Kriti Industries (India) Limited,INE479D01038,EQ,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial,override
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
+MAHSCOOTER,Maharashtra Scooters Limited,,BE,Financial Services,Financial Services,Finance,Investment Company,override
+ROML,Raj Oil Mills Limited,,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Edible Oil,override
 SELMC,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 SIS,SIS LIMITED,INE285J01028,EQ,Consumer Discretionary,Consumer Services,Other Consumer Services,Other Consumer Services,override
 UNIVAFOODS,,,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
