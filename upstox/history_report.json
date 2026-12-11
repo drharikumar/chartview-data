@@ -1,19 +1,21 @@
 {
- "when": "2026-12-10T04:49:10.273128Z",
+ "when": "2026-12-11T07:05:52.719579Z",
  "range": [
-  "2026-12-03",
-  "2026-12-10"
+  "2026-12-04",
+  "2026-12-11"
  ],
- "stocks_requested": 2621,
+ "stocks_requested": 2623,
  "fetched": 2607,
  "empty": [
   "ELCIDIN",
   "KALYANI",
-  "WILLAMAGOR"
+  "WILLAMAGOR",
+  "SKCIL"
  ],
  "no_upstox_key": [
   "DRAGARWQ",
   "ELPROINTL",
+  "HINDWAREAP",
   "LAL",
   "MAHSCOOTER",
   "ROML",
@@ -25,7 +27,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 13000,
+ "bars": 12999,
  "complete": true,
  "stopped_early": false,
  "years_written": [
