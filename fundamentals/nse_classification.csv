@@ -23,7 +23,6 @@ BETA,Beta Drugs Limited,INE351Y01019,EQ,Healthcare,Healthcare,Pharmaceuticals & 
 BOHRAIND,Bohra Industries Limited,INE802W01023,EQ,Commodities,Chemicals,Fertilizers & Agrochemicals,Fertilizers,override
 BSE,BSE Limited,INE118H01025,EQ,Financial Services,Financial Services,Capital Markets,Exchange and Data Platform,override
 CDSL,Central Depository Services (India) Limited,INE736A01011,EQ,Financial Services,Financial Services,Capital Markets,Depositories Clearing Houses and Other Intermediaries,override
-CLCIND,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 CONSOFINVT,Consolidated Finvest & Holdings Limited,INE025A01027,BE,Financial Services,Financial Services,Finance,Investment Company,override
 CRESTO,CRESTO TECHNO LIMITED,INE203Y01012,BE,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Media & Entertainment,override
 CROWN,Crown Lifters Limited,INE491V01019,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,override
@@ -31,7 +30,6 @@ DANGEE,Dangee Dums Limited,INE688Y01022,EQ,Consumer Discretionary,Consumer Servi
 DPSCLTD,DPSC Limited,INE360C01024,BE,Utilities,Power,Power,Integrated Power Utilities,override
 EIFFL,Euro India Fresh Foods Limited,INE546V01010,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
 ELGIRUBCO,Elgi Rubber Company Limited,INE819L01012,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
-ENCUBE,Encube Ethicals Limited,INE302V01026,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,kept:yahoo:Drug Manufacturers - Specialty & Generic (matches 97% of 98 BSE-classified stocks)
 FOCUS,Focus Lighting and Fixtures Limited,INE593W01028,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances,override
 GANGAFORGE,Ganga Forging Limited,INE691Z01023,EQ,Industrials,Capital Goods,Industrial Products,Castings & Forgings,override
 GEEKAYWIRE,Geekay Wires Limited,INE669X01032,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
@@ -45,7 +43,6 @@ GVPTECH,GVP Infotech Limited,INE382T01030,BE,Information Technology,Information 
 HECPROJECT,HEC Infra Projects Limited,INE558R01013,EQ,Industrials,Construction,Construction,Civil Construction,override
 HINDCON,Hindcon Chemicals Limited,INE642Y01029,BE,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals,override
 ICEMAKE,Ice Make Refrigeration Limited,INE520Y01019,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
-INTERARCH,Interarch Building Solutions Limited,INE00M901018,EQ,Industrials,Construction,Construction,Civil Construction,override
 IRISDOREME,Iris Clothings Limited,INE01GN01025,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,override
 JAIPURKURT,Nandani Creation Limited,INE696V01013,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,override
 JMA,Jullundur Motor Agency (Delhi) Limited,INE412C01023,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
@@ -104,7 +101,6 @@ SIKKO,Sikko Industries Limited,INE112X01025,BE,Commodities,Chemicals,Fertilizers
 SILGO,Silgo Retail Limited,INE01II01013,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,override
 SINTERCOM,Sintercom India Limited,INE129Z01016,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 SONAMLTD,SONAM LIMITED,INE00LM01029,BE,Consumer Discretionary,Consumer Durables,Consumer Durables,Houseware,override
-SPAL,S. P. Apparels Limited,INE212I01016,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,override
 SPCENET,Spacenet Enterprises India Limited,INE970N01027,EQ,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech),override
 STEELCITY,Steel City Securities Limited,INE395H01011,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,override
 SUMIT,Sumit Woods Limited,INE748Z01013,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,override
@@ -547,6 +543,7 @@ CIFL,Capital India Finance Limited,INE345H01024,EQ,Financial Services,Financial 
 CINELINE,Cineline India Limited,INE704H01022,EQ,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Film Production Distribution & Exhibition,override
 CINEVISTA,Cinevista Limited,INE039B01026,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,override
 CIPLA,Cipla Limited,INE059A01026,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
+CLCIND,CLC Industries Limited,INE376C01038,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 CLEAN,Clean Science and Technology Limited,INE227W01023,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals,override
 CLEANMAX,Clean Max Enviro Energy Solutions Limited,INE647U01026,EQ,Utilities,Power,Power,Power Generation,override
 CLEDUCATE,CL Educate Limited,INE201M01029,EQ,Consumer Discretionary,Consumer Services,Other Consumer Services,Education,override
@@ -740,6 +737,7 @@ EMPIND,Empire Industries Limited,INE515H01014,EQ,Diversified,Diversified,Diversi
 EMPOWER,Empower India Limited,INE507F01023,EQ,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting,override
 EMSLIMITED,EMS Limited,INE0OV601013,EQ,Utilities,Utilities,Other Utilities,Waste Management,override
 EMUDHRA,eMudhra Limited,INE01QM01018,EQ,Information Technology,Information Technology,IT - Services,IT Enabled Services,override
+ENCUBE,Encube Ethicals Limited,INE302V01026,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 ENDURANCE,Endurance Technologies Limited,INE913H01037,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 ENERGYDEV,Energy Development Company Limited,INE306C01019,EQ,Utilities,Power,Power,Power Generation,override
 ENGINERSIN,Engineers India Limited,INE510A01028,EQ,Industrials,Construction,Construction,Civil Construction,override
@@ -800,6 +798,7 @@ FLEXITUFF,Flexituff Ventures International Limited,INE060J01017,EQ,Consumer Disc
 FLUOROCHEM,Gujarat Fluorochemicals Limited,INE09N301011,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals,override
 FMGOETZE,Federal-Mogul Goetze (India) Limited.,INE529A01010,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 FMNL,Future Market Networks Limited,INE360L01017,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,override
+FOODLINK,Foodlink F&B Holdings (India) Limited,INE0PJD01021,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants,bse:ComHeader
 FOODSIN,Foods & Inns Limited,INE976E01023,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
 FORCEMOT,FORCE MOTORS LTD,INE451A01017,EQ,Consumer Discretionary,Automobile and Auto Components,Automobiles,Passenger Cars & Utility Vehicles,override
 FORTIS,Fortis Healthcare Limited,INE061F01013,EQ,Healthcare,Healthcare,Healthcare Services,Hospital,override
@@ -1092,8 +1091,10 @@ INNOVANA,Innovana Thinklabs Limited,INE403Y01018,EQ,Information Technology,Infor
 INOXGREEN,Inox Green Energy Services Limited,INE510W01014,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,override
 INOXINDIA,INOX India Limited,INE616N01034,EQ,Industrials,Capital Goods,Industrial Products,Other Industrial Products,override
 INOXWIND,Inox Wind Limited,INE066P01011,EQ,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment,override
+INTEGRIS,Integris Medtech Limited,INE05GT01023,EQ,Healthcare,Healthcare,Healthcare Equipment & Supplies,Medical Equipment & Supplies,bse:ComHeader
 INTELLECT,Intellect Design Arena Limited,INE306R01017,EQ,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting,override
 INTENTECH,Intense Technologies Limited,INE781A01025,EQ,Information Technology,Information Technology,IT - Services,IT Enabled Services,override
+INTERARCH,Interarch Building Solutions Limited,INE00M901026,EQ,Industrials,Construction,Construction,Civil Construction,override
 INTLCONV,International Conveyors Limited,INE575C01027,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
 INVENTURE,Inventure Growth & Securities Limited,INE878H01024,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,override
 INVPRECQ,Investment & Precision Castings Limited,INE155E01016,EQ,Industrials,Capital Goods,Industrial Products,Castings & Forgings,override
@@ -1397,6 +1398,7 @@ MARSONS,Marsons Limited,INE415B01044,EQ,Industrials,Capital Goods,Electrical Equ
 MASFIN,MAS Financial Services Limited,INE348L01012,EQ,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC),override
 MASTEK,Mastek Limited,INE759A01021,EQ,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting,override
 MASTERTR,Master Trust Limited,INE677D01037,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,override
+MATANGI,Matangi Rubber Limited,INE1DHT01017,BE,Consumer Discretionary,Automobile and Auto Components,Auto Components,Tyres & Rubber Products,bse:ComHeader
 MATRIMONY,Matrimony.Com Limited,INE866R01028,EQ,Consumer Discretionary,Consumer Services,Retailing,Internet & Catalogue Retail,override
 MAWANASUG,Mawana Sugars Limited,INE636A01039,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,override
 MAXESTATES,Max Estates Limited,INE03EI01018,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,override
@@ -1468,6 +1470,7 @@ MOMSBELIEF,Rays of Belief Limited,INE1FCO01014,EQ,Healthcare,Healthcare,Healthca
 MONARCH,Monarch Networth Capital Limited,INE903D01011,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,override
 MONEYBOXX,Moneyboxx Finance Limited,INE296Q01012,EQ,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC),override
 MONEYVIEW,Moneyview Limited,INE0PTN01011,EQ,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech),override
+MONOMARK,Monomark Engineering (India) Limited,INE1WHW01011,BE,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,bse:ComHeader
 MONTECARLO,Monte Carlo Fashions Limited,INE950M01013,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,override
 MONTEIL,MONTEIL LIMITED,INE740X01023,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,override
 MOREPENLAB,Morepen Laboratories Limited,INE083A01026,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
@@ -2039,6 +2042,7 @@ SIRCA,Sirca Paints India Limited,INE792Z01011,EQ,Consumer Discretionary,Consumer
 SIYSIL,Siyaram Silk Mills Limited,INE076B01028,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 SJS,S.J.S. Enterprises Limited,INE284S01014,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 SJVN,SJVN Limited,INE002L01015,EQ,Utilities,Power,Power,Power Generation,override
+SKCIL,Shri Keshav Cements and Infra Limited,INE260E01014,EQ,Commodities,Construction Materials,Cement & Cement Products,Cement & Cement Products,bse:ComHeader
 SKFINDIA,SKF India Limited,INE640A01023,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 SKFINDUS,SKF India (Industrial) Limited,INE2J8701016,EQ,Industrials,Capital Goods,Industrial Products,Abrasives & Bearings,override
 SKIPPER,Skipper Limited,INE439E01022,EQ,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment,override
@@ -2066,6 +2070,7 @@ SONATSOFTW,Sonata Software Limited,INE269A01021,EQ,Information Technology,Inform
 SOTL,Savita Oil Technologies Limited,INE035D01020,EQ,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants,override
 SOUTHBANK,The South Indian Bank Limited,INE683A01023,EQ,Financial Services,Financial Services,Banks,Private Sector Bank,override
 SOUTHWEST,South West Pinnacle Exploration Limited,INE980Y01015,EQ,Services,Services,Commercial Services & Supplies,Diversified Commercial Services,override
+SPAL,S. P. Apparels Limited,INE212I01024,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels,override
 SPANDANA,Spandana Sphoorty Financial Limited,INE572J01011,EQ,Financial Services,Financial Services,Finance,Microfinance Institutions,override
 SPARC,Sun Pharma Advanced Research Company Limited,INE232I01014,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
 SPECIALITY,Speciality Restaurants Limited,INE247M01014,BE,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants,override
@@ -2158,6 +2163,7 @@ SVLL,Shree Vasu Logistics Limited,INE00CE01017,EQ,Services,Services,Transport Se
 SVPGLOB,SVP GLOBAL TEXTILES LIMITED,INE308E01029,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 SWANCORP,SWAN CORP LIMITED,INE665A01038,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals,override
 SWANDEF,Swan Defence and Heavy Industries Limited,INE542F01020,BE,Industrials,Capital Goods,Industrial Manufacturing,Ship Building & Allied Services,override
+SWARA,Swara Baby Products Limited,INE1CDT01026,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products,Personal Care,bse:ComHeader
 SWARAJ,Swaraj Suiting Limited,INE0GMR01016,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 SWARAJENG,Swaraj Engines Limited,INE277A01016,EQ,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines,override
 SWARNSAR,Swarnsarita Jewels India Limited,INE967A01012,BE,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,override
@@ -2234,6 +2240,7 @@ THOMASCOTT,Thomas Scott (India) Limited,INE480M01011,EQ,Consumer Discretionary,T
 THYROCARE,Thyrocare Technologies Limited,INE594H01019,EQ,Healthcare,Healthcare,Healthcare Services,Healthcare Service Provider,override
 TI,Tilaknagar Industries Limited,INE133E01013,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries,override
 TICL,Twamev Construction and Infrastructure Limited,INE388G01026,EQ,Industrials,Construction,Construction,Civil Construction,override
+TIERAMET,Tieramet Limited,INE2S5801018,BE,Industrials,Capital Goods,Industrial Products,Aluminium Copper & Zinc Products,bse:ComHeader
 TIGERLOGS,Tiger Logistics (India) Limited,INE906O01029,EQ,Services,Services,Transport Services,Logistics Solution Provider,override
 TIIL,Technocraft Industries (India) Limited,INE545H01011,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 TIINDIA,Tube Investments of India Limited,INE974X01010,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
@@ -2249,6 +2256,7 @@ TIPSMUSIC,Tips Music Limited,INE716B01029,EQ,Consumer Discretionary,Media Entert
 TITAGARH,TITAGARH RAIL SYSTEMS LIMITED,INE615H01020,EQ,Industrials,Capital Goods,Industrial Manufacturing,Railway Wagons,override
 TITAN,Titan Company Limited,INE280A01028,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,override
 TMB,Tamilnad Mercantile Bank Limited,INE668A01016,EQ,Financial Services,Financial Services,Banks,Private Sector Bank,override
+TMCINDIA,TMC Transformers (India) Limited,INE1EKW01013,EQ,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment,bse:ComHeader
 TMCV,Tata Motors Limited,INE1TAE01010,EQ,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Commercial Vehicles,override
 TMPV,Tata Motors Passenger Vehicles Limited,INE155A01022,EQ,Consumer Discretionary,Automobile and Auto Components,Automobiles,Passenger Cars & Utility Vehicles,override
 TNPETRO,Tamilnadu PetroProducts Limited,INE148A01019,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals,override
@@ -2268,6 +2276,7 @@ TRANSPEK,Transpek Industry Limited,INE687A01016,EQ,Commodities,Chemicals,Chemica
 TRANSRAILL,Transrail Lighting Limited,INE454P01035,EQ,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment,override
 TRANSWORLD,TRANSWORLD SHIPPING LINES LIMITED,INE757B01015,EQ,Services,Services,Transport Services,Shipping,override
 TRAVELFOOD,Travel Food Services Limited,INE103V01028,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants,override
+TRAVELPLUS,Travelstack Tech Limited,INE077301021,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services,bse:ComHeader
 TREEHOUSE,Tree House Education & Accessories Limited,INE040M01013,EQ,Consumer Discretionary,Consumer Services,Other Consumer Services,Education,override
 TREJHARA,TREJHARA SOLUTIONS LIMITED,INE00CA01015,EQ,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting,override
 TREL,Transindia Real Estate Limited,INE0O3901029,EQ,Services,Services,Transport Services,Logistics Solution Provider,override
@@ -2480,8 +2489,6 @@ ZYDUSLIFE,Zydus Lifesciences Limited,INE010B01027,EQ,Healthcare,Healthcare,Pharm
 ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
 BANKA,Banka BioLoo Limited,INE862Y01015,BE,Utilities,Utilities,Unclassified,Unclassified,"yahoo:Pollution & Treatment Controls (sector only, 100% of 2)"
 ESFL,Essen Speciality Films Limited,INE0ITO01014,EQ,Consumer Discretionary,Consumer Durables,Unclassified,Unclassified,"yahoo:Furnishings Fixtures & Appliances (sector only, 100% of 35)"
-INTEGRIS,Integris Medtech Limited,INE05GT01023,EQ,Healthcare,Healthcare,Healthcare Equipment & Supplies,Medical Equipment & Supplies,yahoo:Medical Devices (matches 75% of 4 BSE-classified stocks)
-TRAVELPLUS,Travelstack Tech Limited,INE077301021,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services,yahoo:Travel Services (matches 100% of 6 BSE-classified stocks)
 ADOR,Ador Welding Limited,INE045A01017,EQ,Industrials,Capital Goods,Industrial Products,Other Industrial Products,override
 AIAENG,AIA Engineering Limited,INE212H01026,EQ,Industrials,Capital Goods,Industrial Products,Castings & Forgings,override
 AKUMS,Akums Drugs and Pharmaceuticals Limited,INE09XN01023,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
