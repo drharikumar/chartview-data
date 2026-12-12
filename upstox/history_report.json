@@ -1,16 +1,15 @@
 {
- "when": "2026-12-11T07:05:52.719579Z",
+ "when": "2026-12-12T06:59:32.911490Z",
  "range": [
-  "2026-12-04",
-  "2026-12-11"
+  "2026-12-05",
+  "2026-12-12"
  ],
- "stocks_requested": 2623,
- "fetched": 2607,
+ "stocks_requested": 2627,
+ "fetched": 2615,
  "empty": [
   "ELCIDIN",
   "KALYANI",
-  "WILLAMAGOR",
-  "SKCIL"
+  "WILLAMAGOR"
  ],
  "no_upstox_key": [
   "DRAGARWQ",
@@ -21,13 +20,10 @@
   "ROML",
   "SHUKRAPHAR",
   "UMIYA-MRO",
-  "VIRAT",
-  "LASA",
-  "SELMC",
-  "UNIVAFOODS"
+  "VIRAT"
  ],
  "errors": [],
- "bars": 12999,
+ "bars": 13013,
  "complete": true,
  "stopped_early": false,
  "years_written": [
