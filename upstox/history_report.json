@@ -1,11 +1,11 @@
 {
- "when": "2026-12-12T06:59:32.911490Z",
+ "when": "2026-12-15T11:06:10.950171Z",
  "range": [
-  "2026-12-05",
-  "2026-12-12"
+  "2026-12-08",
+  "2026-12-15"
  ],
  "stocks_requested": 2627,
- "fetched": 2615,
+ "fetched": 2611,
  "empty": [
   "ELCIDIN",
   "KALYANI",
@@ -17,13 +17,17 @@
   "HINDWAREAP",
   "LAL",
   "MAHSCOOTER",
+  "MITTAL",
   "ROML",
   "SHUKRAPHAR",
   "UMIYA-MRO",
-  "VIRAT"
+  "VIRAT",
+  "LASA",
+  "SELMC",
+  "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 13013,
+ "bars": 13005,
  "complete": true,
  "stopped_early": false,
  "years_written": [
