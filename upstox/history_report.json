@@ -1,16 +1,17 @@
 {
- "when": "2026-12-16T22:03:24.150679Z",
+ "when": "2026-12-17T18:45:08.478257Z",
  "range": [
-  "2026-12-09",
-  "2026-12-16"
+  "2026-12-10",
+  "2026-12-17"
  ],
- "stocks_requested": 2634,
- "fetched": 2617,
+ "stocks_requested": 2637,
+ "fetched": 2618,
  "empty": [
   "ELCIDIN",
   "KALYANI",
-  "UPHOT",
-  "WILLAMAGOR"
+  "WILLAMAGOR",
+  "FIBE",
+  "LALBABA"
  ],
  "no_upstox_key": [
   "DRAGARWQ",
@@ -21,6 +22,7 @@
   "MITTAL",
   "ROML",
   "SHUKRAPHAR",
+  "TAJGVK",
   "UMIYA-MRO",
   "VIRAT",
   "LASA",
@@ -28,7 +30,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 13082,
+ "bars": 13202,
  "complete": true,
  "stopped_early": false,
  "years_written": [
