@@ -1,17 +1,15 @@
 {
- "when": "2026-12-17T18:45:08.478257Z",
+ "when": "2026-12-18T18:28:57.734195Z",
  "range": [
-  "2026-12-10",
-  "2026-12-17"
+  "2026-12-11",
+  "2026-12-18"
  ],
  "stocks_requested": 2637,
- "fetched": 2618,
+ "fetched": 2620,
  "empty": [
   "ELCIDIN",
   "KALYANI",
-  "WILLAMAGOR",
-  "FIBE",
-  "LALBABA"
+  "WILLAMAGOR"
  ],
  "no_upstox_key": [
   "DRAGARWQ",
@@ -30,7 +28,7 @@
   "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 13202,
+ "bars": 13040,
  "complete": true,
  "stopped_early": false,
  "years_written": [
