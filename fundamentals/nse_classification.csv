@@ -995,7 +995,6 @@ HINDZINC,Hindustan Zinc Limited,INE267A01025,EQ,Commodities,Metals & Mining,Non 
 HIRECT,Hirect Limited,INE835D01023,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
 HISARMETAL,Hisar Metal Industries Limited,INE598C01011,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
 HITECH,Hi-Tech Pipes Limited,INE106T01025,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,override
-HITECHCORP,Hitech Corporation Limited,INE120D01012,BE,Industrials,Capital Goods,Industrial Products,Packaging,override
 HITECHGEAR,The Hi-Tech Gears Limited,INE127B01011,BE,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 HLEGLAS,HLE Glascoat Limited,INE461D01028,EQ,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products,override
 HLVLTD,HLV LIMITED,INE102A01024,EQ,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts,override
@@ -2619,6 +2618,7 @@ BRIGHTOUTD,Bright Outdoor Media Limited,INE0OMI01019,EQ,Consumer Discretionary,M
 BRNL,Bharat Road Network Limited,INE727S01012,EQ,Industrials,Construction,Construction,Civil Construction,override
 DJML,DJ Mediaprint & Logistics Limited,INE0B1K01014,EQ,Services,Services,Transport Services,Logistics Solution Provider,override
 HINDWAREAP,Hindware Home Innovation Limited,,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Sanitary Ware,override
+HITECHCORP,Hitech Corporation Limited,,BE,Industrials,Capital Goods,Industrial Products,Packaging,override
 KRITI,Kriti Industries (India) Limited,INE479D01038,EQ,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial,override
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
 MAHSCOOTER,Maharashtra Scooters Limited,,BE,Financial Services,Financial Services,Finance,Investment Company,override
