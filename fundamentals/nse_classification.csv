@@ -464,7 +464,7 @@ BOROLTD,Borosil Limited,INE02PY01013,EQ,Consumer Discretionary,Consumer Durables
 BORORENEW,BOROSIL RENEWABLES LIMITED,INE666D01022,EQ,Industrials,Capital Goods,Industrial Products,Glass - Industrial,override
 BOROSCI,Borosil Scientific Limited,INE02L001032,EQ,Industrials,Capital Goods,Industrial Products,Glass - Industrial,override
 BOSCH-HCIL,BOSCH HOME COMFORT INDIA LIMITED,INE782A01015,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances,override
-BOSCHLTD,Bosch Limited,INE323A01026,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
+BOSCHLTD,Bosch Limited,INE323A01034,EQ,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments,override
 BPCL,Bharat Petroleum Corporation Limited,INE029A01011,EQ,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Refineries & Marketing,override
 BPL,BPL Limited,INE110A01019,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Consumer Electronics,override
 BPLPHARMA,Bharat Parenterals Limited,INE365Y01019,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
@@ -2040,6 +2040,7 @@ SIGNPOST,Signpost India Limited,INE0KGZ01021,EQ,Consumer Discretionary,Media Ent
 SIKA,Sika Interplant Systems Limited,INE438E01032,EQ,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense,override
 SIL,Standard Industries Limited,INE173A01025,EQ,Consumer Discretionary,Realty,Realty,Real Estate related services,override
 SILINV,SIL Investments Limited,INE923A01015,BE,Financial Services,Financial Services,Finance,Investment Company,override
+SILLVERTON,Sillverton Industries Limited,INE1C2101020,EQ,Commodities,Forest Materials,Paper Forest & Jute Products,Paper & Paper Products,bse:ComHeader
 SILVERTUC,Silver Touch Technologies Limited,INE625X01026,EQ,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting,override
 SIMPLEXINF,Simplex Infrastructures Limited,INE059B01024,EQ,Industrials,Construction,Construction,Civil Construction,override
 SIMPLXREA,Simplex Realty Limited,INE167H01014,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,override
@@ -2166,6 +2167,7 @@ SUVEN,Suven Life Sciences Limited,INE495B01038,EQ,Healthcare,Healthcare,Healthca
 SUVIDHAA,Suvidhaa Infoserve Limited,INE018401013,EQ,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech),override
 SUYOG,Suyog Telematics Limited,INE442P01014,EQ,Telecommunication,Telecommunication,Telecom - Services,Telecom - Infrastructure,override
 SUZLON,Suzlon Energy Limited,INE040H01021,EQ,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment,override
+SVATANTRA,Svatantra Microfin Limited,INE00MX01016,EQ,Financial Services,Financial Services,Finance,Microfinance Institutions,bse:ComHeader
 SVGLOBAL,S V Global Mill Limited,INE159L01013,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,override
 SVLL,Shree Vasu Logistics Limited,INE00CE01017,EQ,Services,Services,Transport Services,Logistics Solution Provider,override
 SVPGLOB,SVP GLOBAL TEXTILES LIMITED,INE308E01029,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
