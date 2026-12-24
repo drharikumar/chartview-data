@@ -5,13 +5,16 @@ LAL,,not in NSE's equity list (ETF / fund / bond / other instrument)
 SHUKRAPHAR,,not in NSE's equity list (ETF / fund / bond / other instrument)
 UMIYA-MRO,,not in NSE's equity list (ETF / fund / bond / other instrument)
 VIRAT,,not in NSE's equity list (ETF / fund / bond / other instrument)
+APPLCONTNR,INE1HT701013,"classified, but no shares/float from any source"
 ARCOTECH,INE574I01035,"classified, but no shares/float from any source"
 ATOMBERG,INE0PF101013,"classified, but no shares/float from any source"
 BAJAJNIV,INE288A01013,"classified, but no shares/float from any source"
+CARLINDIA,INE2PJK01022,"classified, but no shares/float from any source"
 ENCUBE,INE302V01026,"classified, but no shares/float from any source"
 FIBE,INE563X01029,"classified, but no shares/float from any source"
 FOODLINK,INE0PJD01021,"classified, but no shares/float from any source"
 GUJVICTORY,INE2CH301028,"classified, but no shares/float from any source"
+HOTELPOLO,INE2HMM01011,"classified, but no shares/float from any source"
 INCRDFIN,INE732W01014,"classified, but no shares/float from any source"
 INTEGRIS,INE05GT01023,"classified, but no shares/float from any source"
 LALBABA,INE1EEP01028,"classified, but no shares/float from any source"
@@ -29,6 +32,7 @@ TANFACIND,INE639B01023,"classified, but no shares/float from any source"
 TIERAMET,INE2S5801018,"classified, but no shares/float from any source"
 TMCINDIA,INE1EKW01013,"classified, but no shares/float from any source"
 TRAVELPLUS,INE077301021,"classified, but no shares/float from any source"
+UJINPHARMA,INE2J9C01014,"classified, but no shares/float from any source"
 VERITASFIN,INE448U01011,"classified, but no shares/float from any source"
 GKWLIMITED,INE528A01020,second source found nothing (NSE blocked/empty; Yahoo industry 'Specialty Business Services' not mappable)
 INFINIUM,INE0MRE01011,"no BSE listing for this ISIN, so no classification"
