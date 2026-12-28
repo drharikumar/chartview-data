@@ -70,6 +70,7 @@ MASKINVEST,Mask Investments Limited,INE885F01015,EQ,Financial Services,Financial
 MBAPL,Madhya Bharat Agro Products Limited,INE900L01028,EQ,Commodities,Chemicals,Fertilizers & Agrochemicals,Fertilizers,override
 MCL,M TEK COPPER LIMITED,INE813V01022,EQ,Commodities,Metals & Mining,Non - Ferrous Metals,Copper,override
 MITCON,MITCON Consultancy & Engineering Services Limited,INE828O01033,EQ,Industrials,Construction,Construction,Civil Construction,override
+MITTAL,Mittal Life Style Limited,,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 MMP,MMP Industries Limited,INE511Y01018,EQ,Commodities,Metals & Mining,Non - Ferrous Metals,Aluminium,override
 MOKSH,Moksh Ornaments Limited,INE514Y01020,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,override
 NBIFIN,N. B. I. Industrial Finance Company Limited,INE365I01020,EQ,Financial Services,Financial Services,Finance,Investment Company,override
@@ -252,6 +253,7 @@ ANDHRSUGAR,The Andhra Sugars Limited,INE715B01021,EQ,Commodities,Chemicals,Chemi
 ANDREWYU,Andrew Yule & Company Limited,INE449C01025,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Tea & Coffee,override
 ANGELONE,Angel One Limited,INE732I01021,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,override
 ANIKINDS,Anik Industries Limited,INE087B01017,EQ,Services,Services,Commercial Services & Supplies,Trading & Distributors,override
+ANJALILAB,Anjali LabTech Limited,INE1L8901028,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,bse:ComHeader
 ANMOL,Anmol India Limited,INE02AR01019,BE,Energy,Oil Gas & Consumable Fuels,Consumable Fuels,Trading Coal,override
 ANNU,Annu Projects Limited,INE103001017,EQ,Industrials,Construction,Construction,Civil Construction,override
 ANSALBU,Ansal Buildwell Limited,INE030C01015,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,override
@@ -2628,7 +2630,6 @@ HITECHCORP,Hitech Corporation Limited,,BE,Industrials,Capital Goods,Industrial P
 KRITI,Kriti Industries (India) Limited,INE479D01038,EQ,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial,override
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
 MAHSCOOTER,Maharashtra Scooters Limited,,BE,Financial Services,Financial Services,Finance,Investment Company,override
-MITTAL,Mittal Life Style Limited,,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 ROML,Raj Oil Mills Limited,,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Edible Oil,override
 SELMC,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 SIS,SIS LIMITED,INE285J01028,EQ,Consumer Discretionary,Consumer Services,Other Consumer Services,Other Consumer Services,override
