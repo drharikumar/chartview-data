@@ -1,8 +1,8 @@
 {
- "when": "2026-12-31T20:49:22.468383Z",
+ "when": "2027-01-01T21:06:33.301468Z",
  "range": [
-  "2026-12-24",
-  "2026-12-31"
+  "2026-12-25",
+  "2027-01-01"
  ],
  "stocks_requested": 2651,
  "fetched": 2632,
@@ -14,6 +14,7 @@
  "no_upstox_key": [
   "DRAGARWQ",
   "ELPROINTL",
+  "HEADSUP",
   "HINDWAREAP",
   "HITECHCORP",
   "LAL",
@@ -26,15 +27,15 @@
   "VIRAT",
   "LASA",
   "SELMC",
-  "UNIVAFOODS",
-  "TITANSEC"
+  "UNIVAFOODS"
  ],
  "errors": [],
- "bars": 10508,
+ "bars": 10500,
  "complete": true,
  "stopped_early": false,
  "years_written": [
-  "2026"
+  "2026",
+  "2027"
  ],
  "big_jumps_over_35pct": [],
  "note": "Upstox prices are not adjusted for splits/bonus: a big one-day jump that is really a split is listed in big_jumps."
